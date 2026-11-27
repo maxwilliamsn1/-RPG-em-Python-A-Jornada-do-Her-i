@@ -1,0 +1,12 @@
+
+Tema
+Desenvolvimento de um jogo RPG em Python utilizando conceitos de programação
+ estruturada, listas, dicionários, funções e lógica de combate.
+
+Descrição do jogo
+O jogo permite ao usuário escolher uma classe de personagem (Guerreiro, Mago ou Arqueiro),
+ cada uma com atributos diferentes. Durante a aventura,
+   o jogador enfrenta diversos inimigos em batalhas por turnos, podendo atacar ou utilizar itens do inventário. 
+   Ao derrotar inimigos, o personagem ganha experiência, sobe de nível e melhora seus atributos.
+     O objetivo final é derrotar o Dragão, o chefe do jogo.
+
