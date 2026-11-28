@@ -1,12 +1,61 @@
+🐉 RPG Python – A Jornada do Herói
 
-Tema
-Desenvolvimento de um jogo RPG em Python utilizando conceitos de programação
- estruturada, listas, dicionários, funções e lógica de combate.
+Um jogo RPG desenvolvido em Python como projeto acadêmico, utilizando programação estruturada, listas, dicionários, funções e lógica de combate.
 
-Descrição do jogo
-O jogo permite ao usuário escolher uma classe de personagem (Guerreiro, Mago ou Arqueiro),
- cada uma com atributos diferentes. Durante a aventura,
-   o jogador enfrenta diversos inimigos em batalhas por turnos, podendo atacar ou utilizar itens do inventário. 
-   Ao derrotar inimigos, o personagem ganha experiência, sobe de nível e melhora seus atributos.
-     O objetivo final é derrotar o Dragão, o chefe do jogo.
+🎯 Objetivo
+
+Desenvolver um jogo RPG em que o jogador escolhe uma classe, enfrenta inimigos, utiliza itens, ganha experiência e evolui até enfrentar o Dragão, o chefão final.
+
+⚔️ Funcionalidades
+
+Escolha entre Guerreiro, Mago e Arqueiro.
+
+Batalhas por turnos.
+
+Sistema de ataque e defesa.
+
+Inventário com poções e espada amolada.
+
+Sistema de experiência e evolução.
+
+Cinco inimigos, incluindo o Dragão.
+
+🛠️ Tecnologias
+
+Python 3
+
+Biblioteca random
+
+Listas e dicionários
+
+Funções e estruturas condicionais
+
+Laços de repetição
+
+▶️ Como executar
+
+Instale o Python 3.
+
+Clone o repositório.
+
+Entre na pasta do projeto.
+
+Execute:
+
+python main.py
+
+📅 Informações do projeto
+
+Data: 29/05/2026
+
+Linguagem: Python
+
+Categoria: Jogo RPG
+
+Finalidade: Projeto acadêmico
+
+📚 Conceitos aplicados
+
+Programação estruturada, funções, listas, dicionários, estruturas condicionais, repetição e lógica de combate.
+
 
